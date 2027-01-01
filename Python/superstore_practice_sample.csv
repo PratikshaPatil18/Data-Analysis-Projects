@@ -1,0 +1,21 @@
+Order ID,Order Date,Region,Category,Customer Name,Quantity,Sales,Profit
+CA-2026-1001,2026-01-05,West,Technology,Ava Smith,2,1200,240
+CA-2026-1002,2026-01-12,East,Furniture,Liam Brown,1,850,85
+CA-2026-1003,2026-01-18,Central,Office Supplies,Noah Wilson,5,250,50
+CA-2026-1004,2026-02-03,South,Technology,Emma Davis,3,1800,360
+CA-2026-1005,2026-02-14,West,Furniture,Olivia Taylor,2,1100,-110
+CA-2026-1006,2026-02-21,East,Office Supplies,James Miller,4,320,64
+CA-2026-1007,2026-03-02,Central,Technology,Sophia Moore,1,950,190
+CA-2026-1008,2026-03-11,South,Furniture,Benjamin Lee,3,1450,145
+CA-2026-1009,2026-03-19,West,Office Supplies,Mia Anderson,6,480,96
+CA-2026-1010,2026-04-07,East,Technology,Lucas Thomas,2,1600,320
+CA-2026-1011,2026-04-15,Central,Furniture,Isabella Jackson,1,700,-70
+CA-2026-1012,2026-04-26,South,Office Supplies,Ethan White,8,560,112
+CA-2026-1013,2026-05-04,West,Technology,Charlotte Harris,1,2100,420
+CA-2026-1014,2026-05-16,East,Furniture,Mason Martin,2,980,98
+CA-2026-1015,2026-05-28,Central,Office Supplies,Amelia Thompson,3,180,36
+CA-2026-1016,2026-06-06,South,Technology,Henry Garcia,2,1300,260
+CA-2026-1017,2026-06-17,West,Furniture,Harper Martinez,1,620,-62
+CA-2026-1018,2026-06-25,East,Office Supplies,Alexander Robinson,7,420,84
+CA-2026-1019,2026-07-08,Central,Technology,Evelyn Clark,2,1750,350
+CA-2026-1020,2026-07-22,South,Furniture,Daniel Rodriguez,2,900,90
